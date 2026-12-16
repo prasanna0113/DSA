@@ -1,10 +1,13 @@
 class Solution {
     public int[] shuffle(int[] nums, int n) {
-        int[] result = new int[n * 2];
+        int[] r = new int[n * 2];
+        int k= 0;
         for(int i=0;i<n;i++){
-            result[2*i] = nums[i];
-            result[2*i+1] = nums[i+n];
+            r[k] = nums[i];
+            k++;
+            r[k] = nums[i+n];
+            k++;
         }
-        return result;
+        return r;
     }
 }
